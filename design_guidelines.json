@@ -1,0 +1,91 @@
+{
+  "theme": "Light",
+  "archetype": "Archetype 4 (Swiss & High-Contrast) + Organic Rescue Tech",
+  "mood": "Bold, Authoritative, Urgent, Premium Hardware Startup",
+  "colors": {
+    "background": "#FAFAFA",
+    "foreground": "#0A0A0A",
+    "primary": "#FFCC00",
+    "primary_foreground": "#0A0A0A",
+    "secondary": "#1B93A4",
+    "secondary_foreground": "#FAFAFA",
+    "accent_dark": "#1A1A1A",
+    "muted": "#F3F4F6",
+    "muted_foreground": "#6B7280",
+    "border": "#E5E7EB",
+    "destructive": "#ef4444",
+    "destructive_foreground": "#FAFAFA"
+  },
+  "typography": {
+    "heading_font": "Outfit, sans-serif",
+    "body_font": "IBM Plex Sans, sans-serif",
+    "mono_font": "IBM Plex Mono, monospace",
+    "h1": "text-5xl sm:text-6xl lg:text-7xl tracking-tighter font-black uppercase",
+    "h2": "text-4xl sm:text-5xl tracking-tight font-bold",
+    "h3": "text-2xl sm:text-3xl tracking-tight font-semibold",
+    "body": "text-base leading-relaxed",
+    "overline": "text-xs tracking-[0.2em] uppercase font-mono font-bold"
+  },
+  "layout": {
+    "strategy": "Swiss Brutalist Grid. Use bento layouts (Tetris Grid) for 'How it Works'. Generous spacing (p-12 to p-32) for sections to let typography breathe.",
+    "border_radius": "rounded-none",
+    "shadows": "Hard drop shadows. e.g., shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] for active cards or CTAs."
+  },
+  "components": {
+    "header": "Sticky navigation with a sharp 1px bottom border. Solid white background. Must contain Logo, Waitlist, and Investor Contact CTAs.",
+    "hero": "Immersive hero with the `hero_drone_rescue` image behind a solid gradient overlay (bg-gradient-to-r from-black/80 to-transparent). Huge typography for the '100 lives/year' statistic. Use hazard yellow for key emphasized text.",
+    "how_it_works": "3-step bento grid. Step 1: Smart-Sync Wristband, Step 2: Beach Base Station, Step 3: Autonomous UAV. Use hard borders and high contrast.",
+    "product_tiers": "Grid Borders styling. Exposed skeleton. Pricing amounts ($800, $2000, $4000) are HIDDEN. Buttons MUST say 'Contact for Pricing'. Tiers: Consumer (Families), Business (Hotels & Resorts), Government (Municipalities).",
+    "competitive_advantage": "Dark mode section (inverted contrast) to create visual tension. 'Eye in the sky, zero distractions, unmatched speed.'",
+    "founders": "Clean portrait cards, solid backgrounds with 1px black border. Henry and Grace Kennedy.",
+    "investor_form": "Shadcn Form, highly customized with sharp corners (rounded-none), solid 1px borders, and strong focus rings. Use IBM Plex Mono for form labels.",
+    "waitlist": "High contrast section with hazard stripe motif as an accent or border.",
+    "chatbot": "Bottom right floating widget. 1px solid black border, sharp corners, bold header.",
+    "footer": "Massive typography, dark background. Repeating hazard stripes on top border."
+  },
+  "media": {
+    "logo": {
+      "url": "https://customer-assets.emergentagent.com/job_beach-drone-shield/artifacts/ojlee108_Untitled%20design%20%2824%29.png",
+      "alt": "RipDrone Logo"
+    },
+    "hero_image": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/da6a8e03-45c2-440c-98db-c85427f04e21/images/c482a331b84c0c8d2bd95259ba6bb1f9e8ea88c60c1338776d23feb802ea442f.png",
+      "alt": "Rescue Drone hovering over ocean"
+    },
+    "wristband": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/da6a8e03-45c2-440c-98db-c85427f04e21/images/1ef2fb6dbb05b00a3cd46358909fd1b2f91ae9597a7de4b4a543161cead86175.png",
+      "alt": "Smart-Sync Wristband"
+    },
+    "base_station": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/da6a8e03-45c2-440c-98db-c85427f04e21/images/fb931a02bb7f1019d3793b3975da2674fe71af05556b76ce94ee9ae23384b5b7.png",
+      "alt": "Solar-powered Beach Base Station"
+    },
+    "hazard_bg": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/da6a8e03-45c2-440c-98db-c85427f04e21/images/e18747eeb6ee0bf6d9cef573a16b52788b282973a076c61583466a2d659119d5.png",
+      "alt": "Hazard stripe abstract background"
+    },
+    "stormy_ocean": {
+      "url": "https://images.pexels.com/photos/8438214/pexels-photo-8438214.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Stormy Ocean aerial"
+    },
+    "family_beach": {
+      "url": "https://images.unsplash.com/photo-1596510915124-38eaa5517966?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODl8MHwxfHNlYXJjaHwzfHxmYW1pbHklMjBwbGF5aW5nJTIwb24lMjBiZWFjaHxlbnwwfHx8fDE3Nzk5ODY1ODZ8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "Family playing on beach"
+    },
+    "luxury_resort": {
+      "url": "https://images.unsplash.com/photo-1562790351-d273a961e0e9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwzfHxsdXh1cnklMjBiZWFjaCUyMHJlc29ydCUyMGFlcmlhbHxlbnwwfHx8fDE3Nzk5ODY1ODZ8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "Luxury beach resort aerial"
+    }
+  },
+  "instructions_to_main_agent": [
+    "Load fonts from Google Fonts: Outfit (weights 400,600,700,900), IBM Plex Sans (weights 400,500), IBM Plex Mono (weights 400,700).",
+    "Use pure HTML + Tailwind for marketing layouts. Do not use generic Shadcn Cards for hero and bento grids.",
+    "Pricing tiers MUST NOT show numeric prices. They MUST say 'Contact for Pricing' in the CTA.",
+    "Bento grid for 'How it works': 1. Wristband, 2. Base Station, 3. UAV. Use actual images provided in media object.",
+    "Use solid, hard borders (1px or 2px solid black) with rounded-none to enforce the Swiss Brutalist / Hardware Tech aesthetic. No soft shadows; use brutalist box shadows like shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] for buttons and cards.",
+    "Incorporate the yellow/black hazard stripe motif using CSS repeating-linear-gradient as a decorative border or section divider (e.g. background: repeating-linear-gradient(45deg, #FFCC00, #FFCC00 10px, #0A0A0A 10px, #0A0A0A 20px)).",
+    "Ensure all interactive elements have `data-testid` attributes (e.g., data-testid='hero-cta-button').",
+    "Use Lucide-react or Phosphor icons for technical iconography.",
+    "Make the Waitlist form and Investor Inquiry form distinct: Waitlist is for early access, Investor Inquiry is seeking strategic funding."
+  ]
+}
