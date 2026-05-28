@@ -1,4 +1,4 @@
-from fastapi import FastAPI, APIRouter, HTTPException
+from fastapi import FastAPI, APIRouter, HTTPException, Header
 from dotenv import load_dotenv
 from starlette.middleware.cors import CORSMiddleware
 from motor.motor_asyncio import AsyncIOMotorClient
@@ -209,7 +209,11 @@ async def create_investor(payload: InvestorCreate):
 
 
 @api_router.get("/leads")
-async def list_leads(lead_type: Optional[str] = None, limit: int = 100):
+async def list_leads(lead_type: Optional[str] = None, limit: int = 100,
+                      x_admin_token: Optional[str] = Header(default=None)):
+    admin_token = os.environ.get("ADMIN_TOKEN", "")
+    if not admin_token or x_admin_token != admin_token:
+        raise HTTPException(status_code=401, detail="Unauthorized")
     query = {"type": lead_type} if lead_type else {}
     docs = await db.leads.find(query, {"_id": 0}).sort("created_at", -1).to_list(limit)
     return docs
