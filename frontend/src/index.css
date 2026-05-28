@@ -146,6 +146,9 @@ body {
 /* ============ Selection ============ */
 ::selection { background: #FFCC00; color: #0A0A0A; }
 
+/* Hide Emergent platform badge */
+#emergent-badge { display: none !important; }
+
 /* ============ Number ticker ============ */
 .stat-number {
     font-family: 'Outfit', sans-serif;
