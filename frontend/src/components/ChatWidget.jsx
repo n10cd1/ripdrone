@@ -72,7 +72,7 @@ export default function ChatWidget() {
       <button
         data-testid="chat-toggle"
         onClick={() => setOpen(!open)}
-        className="fixed bottom-6 right-6 z-50 w-16 h-16 bg-rd-yellow border-2 border-black brutal-shadow-sm flex items-center justify-center"
+        className="fixed bottom-6 right-6 z-50 w-16 h-16 bg-rd-yellow border-2 border-black brutal-shadow-sm flex items-center justify-center md:bottom-6 md:right-6 bottom-24 right-4"
         aria-label="Open RipBot"
       >
         {open ? <X size={22} /> : <MessageSquare size={22} />}
@@ -81,7 +81,7 @@ export default function ChatWidget() {
       {open && (
         <div
           data-testid="chat-panel"
-          className="fixed bottom-24 right-6 z-50 w-[92vw] max-w-sm h-[560px] max-h-[80vh] bg-white border-2 border-black brutal-shadow flex flex-col"
+          className="fixed bottom-24 left-6 z-50 w-[92vw] max-w-sm h-[560px] max-h-[80vh] bg-white border-2 border-black brutal-shadow flex flex-col"
         >
           <div className="bg-black text-white px-4 py-3 flex items-center gap-3 border-b-2 border-black">
             <span className="w-2.5 h-2.5 bg-rd-yellow rounded-full pulse-dot" />
